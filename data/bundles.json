@@ -1,0 +1,9 @@
+[
+  {"slug": "india-elections", "name": "India Elections", "description": "Campaigns, polls and results from state and national elections", "keywords": ["election commission", "assembly election", "lok sabha election", "exit poll", "bjp", "congress", "voter turnout", "seat sharing"]},
+  {"slug": "ai-news", "name": "AI News", "description": "New models, research and the policy debate around AI", "keywords": ["artificial intelligence", "llm", "openai", "gemini", "anthropic", "ai regulation", "generative ai", "ai model"]},
+  {"slug": "climate", "name": "Climate Watch", "description": "Climate science, extreme weather and the energy transition", "keywords": ["climate change", "emissions", "heatwave", "renewable energy", "cop", "net zero", "monsoon", "flood"]},
+  {"slug": "cricket", "name": "Cricket", "description": "Team India, IPL and international cricket", "keywords": ["cricket", "ipl", "bcci", "team india", "test match", "odi", "t20 world cup"]},
+  {"slug": "markets", "name": "Markets & Money", "description": "Sensex, Nifty, RBI and the global economy", "keywords": ["sensex", "nifty", "rbi", "repo rate", "inflation", "ipo", "stock market", "rupee"]},
+  {"slug": "startups", "name": "Indian Startups", "description": "Funding rounds, founders and the startup ecosystem", "keywords": ["startup", "funding round", "series a", "unicorn", "venture capital", "founder", "layoffs"]},
+  {"slug": "space", "name": "Space", "description": "ISRO, NASA and the new space race", "keywords": ["isro", "nasa", "spacex", "chandrayaan", "gaganyaan", "rocket launch", "satellite", "mars"]}
+]

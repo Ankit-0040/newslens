@@ -1,0 +1,16 @@
+[
+  {"slug": "world", "name": "World", "description": "International affairs and global events", "keywords": ["united nations", "diplomacy", "foreign minister", "summit", "war", "ceasefire", "sanctions", "embassy"]},
+  {"slug": "india", "name": "India", "description": "National news from across India", "keywords": ["india", "indian", "delhi", "mumbai", "bengaluru", "modi", "lok sabha", "rajya sabha", "supreme court of india"]},
+  {"slug": "politics", "name": "Politics", "description": "Elections, government and policy", "keywords": ["election", "parliament", "congress", "bjp", "senate", "minister", "policy", "vote", "campaign", "opposition"]},
+  {"slug": "business", "name": "Business & Economy", "description": "Markets, companies and the economy", "keywords": ["market", "sensex", "nifty", "stocks", "economy", "gdp", "inflation", "rbi", "federal reserve", "earnings", "ipo"]},
+  {"slug": "technology", "name": "Technology", "description": "Gadgets, software, internet and startups", "keywords": ["smartphone", "apple", "google", "microsoft", "software", "startup", "cybersecurity", "app", "chip", "semiconductor"]},
+  {"slug": "ai", "name": "Artificial Intelligence", "description": "AI research, products and policy", "keywords": ["artificial intelligence", "ai model", "machine learning", "llm", "chatbot", "openai", "gemini", "anthropic", "generative ai", "neural network"]},
+  {"slug": "science", "name": "Science", "description": "Research, space and discoveries", "keywords": ["research", "scientists", "study", "space", "isro", "nasa", "physics", "astronomy", "discovery"]},
+  {"slug": "health", "name": "Health", "description": "Medicine, public health and wellbeing", "keywords": ["health", "hospital", "vaccine", "disease", "virus", "medical", "doctors", "who", "mental health"]},
+  {"slug": "climate", "name": "Climate & Environment", "description": "Climate change, energy and the environment", "keywords": ["climate", "emissions", "carbon", "renewable", "solar", "heatwave", "pollution", "monsoon", "flood", "cop"]},
+  {"slug": "sports", "name": "Sports", "description": "Football, tennis, Olympics and more", "keywords": ["football", "tennis", "olympics", "fifa", "premier league", "match", "tournament", "championship", "goal"]},
+  {"slug": "cricket", "name": "Cricket", "description": "International and domestic cricket", "keywords": ["cricket", "ipl", "bcci", "test match", "odi", "t20", "wicket", "innings", "century"]},
+  {"slug": "entertainment", "name": "Entertainment", "description": "Film, TV, music and culture", "keywords": ["bollywood", "film", "movie", "box office", "actor", "music", "netflix", "series", "hollywood"]},
+  {"slug": "education", "name": "Education", "description": "Schools, universities and exams", "keywords": ["students", "university", "exam", "neet", "jee", "cbse", "school", "college", "education policy"]},
+  {"slug": "lifestyle", "name": "Lifestyle", "description": "Food, travel, culture and everyday life", "keywords": ["travel", "food", "fashion", "recipe", "wellness", "culture"]}
+]

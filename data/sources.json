@@ -1,0 +1,1646 @@
+{
+  "meta": {
+    "about": "News outlets ingested by NewsLens, with political lean and trust score.",
+    "bias_scale": [
+      "left",
+      "center-left",
+      "center",
+      "center-right",
+      "right"
+    ],
+    "rating_basis": "Editorial estimates informed by public media-bias ratings (AllSides, Ad Fontes Media, Media Bias/Fact Check) where an outlet is covered. Indian outlets are mostly not covered by those services, so their labels are estimates. Non-political outlets (tech, science, sports) default to 'center'. trust_score (0-100) is an estimate of factual reliability. Review before relying on these.",
+    "topics": "Optional per-feed topic slug from topics.json, used as a hint for section feeds.",
+    "via": "Feeds marked via=google-news use Google News RSS search results for that outlet because it has no working public RSS feed. Links point to Google News and titles end with ' - Outlet'; the pipeline strips that suffix."
+  },
+  "sources": [
+    {
+      "slug": "the-hindu",
+      "name": "The Hindu",
+      "homepage_url": "https://www.thehindu.com",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+          "topic": "india"
+        },
+        {
+          "url": "https://www.thehindu.com/business/feeder/default.rss",
+          "topic": "business"
+        },
+        {
+          "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "indian-express",
+      "name": "The Indian Express",
+      "homepage_url": "https://indianexpress.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://indianexpress.com/section/india/feed/",
+          "topic": "india"
+        },
+        {
+          "url": "https://indianexpress.com/section/technology/feed/",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "hindustan-times",
+      "name": "Hindustan Times",
+      "homepage_url": "https://www.hindustantimes.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+          "topic": "india"
+        },
+        {
+          "url": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "times-of-india",
+      "name": "The Times of India",
+      "homepage_url": "https://timesofindia.indiatimes.com",
+      "country": "IN",
+      "bias": "center-right",
+      "trust_score": 66,
+      "feeds": [
+        {
+          "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "ndtv",
+      "name": "NDTV",
+      "homepage_url": "https://www.ndtv.com",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/ndtvnews-top-stories"
+        },
+        {
+          "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "india-today",
+      "name": "India Today",
+      "homepage_url": "https://www.indiatoday.in",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 70,
+      "feeds": [
+        {
+          "url": "https://www.indiatoday.in/rss/home"
+        },
+        {
+          "url": "https://www.indiatoday.in/rss/1206514",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "news18",
+      "name": "News18",
+      "homepage_url": "https://www.news18.com",
+      "country": "IN",
+      "bias": "center-right",
+      "trust_score": 60,
+      "feeds": [
+        {
+          "url": "https://www.news18.com/commonfeeds/v1/eng/rss/india.xml",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "the-print",
+      "name": "ThePrint",
+      "homepage_url": "https://theprint.in",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 76,
+      "feeds": [
+        {
+          "url": "https://theprint.in/category/india/feed/",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "scroll",
+      "name": "Scroll.in",
+      "homepage_url": "https://scroll.in",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/ScrollinArticles.rss"
+        }
+      ]
+    },
+    {
+      "slug": "the-wire",
+      "name": "The Wire",
+      "homepage_url": "https://thewire.in",
+      "country": "IN",
+      "bias": "left",
+      "trust_score": 68,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:thewire.in+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news"
+        }
+      ]
+    },
+    {
+      "slug": "the-quint",
+      "name": "The Quint",
+      "homepage_url": "https://www.thequint.com",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 68,
+      "feeds": [
+        {
+          "url": "https://www.thequint.com/stories.rss?time-period=last-24-hours"
+        }
+      ]
+    },
+    {
+      "slug": "newslaundry",
+      "name": "Newslaundry",
+      "homepage_url": "https://www.newslaundry.com",
+      "country": "IN",
+      "bias": "left",
+      "trust_score": 66,
+      "feeds": [
+        {
+          "url": "https://www.newslaundry.com/stories.rss?time-period=last-24-hours"
+        }
+      ]
+    },
+    {
+      "slug": "the-news-minute",
+      "name": "The News Minute",
+      "homepage_url": "https://www.thenewsminute.com",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://www.thenewsminute.com/stories.rss?time-period=last-24-hours"
+        }
+      ]
+    },
+    {
+      "slug": "deccan-herald",
+      "name": "Deccan Herald",
+      "homepage_url": "https://www.deccanherald.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://www.deccanherald.com/stories.rss"
+        }
+      ]
+    },
+    {
+      "slug": "the-tribune",
+      "name": "The Tribune",
+      "homepage_url": "https://www.tribuneindia.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:tribuneindia.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "outlook-india",
+      "name": "Outlook India",
+      "homepage_url": "https://www.outlookindia.com",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 68,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:outlookindia.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news"
+        }
+      ]
+    },
+    {
+      "slug": "firstpost",
+      "name": "Firstpost",
+      "homepage_url": "https://www.firstpost.com",
+      "country": "IN",
+      "bias": "center-right",
+      "trust_score": 62,
+      "feeds": [
+        {
+          "url": "https://www.firstpost.com/commonfeeds/v1/mfp/rss/india.xml",
+          "topic": "india"
+        },
+        {
+          "url": "https://www.firstpost.com/commonfeeds/v1/mfp/rss/world.xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "wion",
+      "name": "WION",
+      "homepage_url": "https://www.wionews.com",
+      "country": "IN",
+      "bias": "center-right",
+      "trust_score": 60,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:wionews.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "republic-world",
+      "name": "Republic World",
+      "homepage_url": "https://www.republicworld.com",
+      "country": "IN",
+      "bias": "right",
+      "trust_score": 40,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:republicworld.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "zee-news",
+      "name": "Zee News",
+      "homepage_url": "https://zeenews.india.com",
+      "country": "IN",
+      "bias": "right",
+      "trust_score": 45,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:zeenews.india.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "india"
+        }
+      ],
+      "is_active": false
+    },
+    {
+      "slug": "times-now",
+      "name": "Times Now",
+      "homepage_url": "https://www.timesnownews.com",
+      "country": "IN",
+      "bias": "right",
+      "trust_score": 48,
+      "feeds": [
+        {
+          "url": "https://www.timesnownews.com/feeds/gns-en-latest.xml"
+        }
+      ]
+    },
+    {
+      "slug": "opindia",
+      "name": "OpIndia",
+      "homepage_url": "https://www.opindia.com",
+      "country": "IN",
+      "bias": "right",
+      "trust_score": 30,
+      "feeds": [
+        {
+          "url": "https://www.opindia.com/feed/"
+        }
+      ]
+    },
+    {
+      "slug": "swarajya",
+      "name": "Swarajya",
+      "homepage_url": "https://swarajyamag.com",
+      "country": "IN",
+      "bias": "right",
+      "trust_score": 52,
+      "feeds": [
+        {
+          "url": "https://swarajyamag.com/stories.rss?time-period=last-24-hours"
+        }
+      ]
+    },
+    {
+      "slug": "dna-india",
+      "name": "DNA India",
+      "homepage_url": "https://www.dnaindia.com",
+      "country": "IN",
+      "bias": "center-right",
+      "trust_score": 55,
+      "feeds": [
+        {
+          "url": "https://www.dnaindia.com/feeds/india.xml",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "free-press-journal",
+      "name": "Free Press Journal",
+      "homepage_url": "https://www.freepressjournal.in",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 60,
+      "feeds": [
+        {
+          "url": "https://www.freepressjournal.in/stories.rss"
+        }
+      ]
+    },
+    {
+      "slug": "livemint",
+      "name": "Mint",
+      "homepage_url": "https://www.livemint.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.livemint.com/rss/news"
+        },
+        {
+          "url": "https://www.livemint.com/rss/markets",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "economic-times",
+      "name": "The Economic Times",
+      "homepage_url": "https://economictimes.indiatimes.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 76,
+      "feeds": [
+        {
+          "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "business-standard",
+      "name": "Business Standard",
+      "homepage_url": "https://www.business-standard.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "financial-express",
+      "name": "Financial Express",
+      "homepage_url": "https://www.financialexpress.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:financialexpress.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "moneycontrol",
+      "name": "Moneycontrol",
+      "homepage_url": "https://www.moneycontrol.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 70,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:moneycontrol.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "business-today",
+      "name": "Business Today",
+      "homepage_url": "https://www.businesstoday.in",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 70,
+      "feeds": [
+        {
+          "url": "https://www.businesstoday.in/rss/home",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "inc42",
+      "name": "Inc42",
+      "homepage_url": "https://inc42.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 70,
+      "feeds": [
+        {
+          "url": "https://inc42.com/feed/",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "yourstory",
+      "name": "YourStory",
+      "homepage_url": "https://yourstory.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 64,
+      "feeds": [
+        {
+          "url": "https://yourstory.com/feed",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "medianama",
+      "name": "MediaNama",
+      "homepage_url": "https://www.medianama.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.medianama.com/feed/",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "gadgets-360",
+      "name": "Gadgets 360",
+      "homepage_url": "https://www.gadgets360.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 70,
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/gadgets360-latest",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "down-to-earth",
+      "name": "Down To Earth",
+      "homepage_url": "https://www.downtoearth.org.in",
+      "country": "IN",
+      "bias": "center-left",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:downtoearth.org.in+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news",
+          "topic": "climate"
+        }
+      ]
+    },
+    {
+      "slug": "bar-and-bench",
+      "name": "Bar & Bench",
+      "homepage_url": "https://www.barandbench.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://www.barandbench.com/stories.rss?time-period=last-24-hours",
+          "topic": "india"
+        }
+      ]
+    },
+    {
+      "slug": "the-better-india",
+      "name": "The Better India",
+      "homepage_url": "https://thebetterindia.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 64,
+      "feeds": [
+        {
+          "url": "https://thebetterindia.com/feed/",
+          "topic": "lifestyle"
+        }
+      ]
+    },
+    {
+      "slug": "espncricinfo",
+      "name": "ESPNcricinfo",
+      "homepage_url": "https://www.espncricinfo.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 86,
+      "feeds": [
+        {
+          "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+          "topic": "cricket"
+        }
+      ]
+    },
+    {
+      "slug": "sportstar",
+      "name": "Sportstar",
+      "homepage_url": "https://sportstar.thehindu.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://sportstar.thehindu.com/cricket/feeder/default.rss",
+          "topic": "cricket"
+        }
+      ]
+    },
+    {
+      "slug": "bollywood-hungama",
+      "name": "Bollywood Hungama",
+      "homepage_url": "https://www.bollywoodhungama.com",
+      "country": "IN",
+      "bias": "center",
+      "trust_score": 58,
+      "feeds": [
+        {
+          "url": "https://www.bollywoodhungama.com/rss/news.xml",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "slug": "bbc-news",
+      "name": "BBC News",
+      "homepage_url": "https://www.bbc.com/news",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 88,
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "topic": "world"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+          "topic": "india"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+          "topic": "technology"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+          "topic": "science"
+        }
+      ]
+    },
+    {
+      "slug": "the-guardian",
+      "name": "The Guardian",
+      "homepage_url": "https://www.theguardian.com",
+      "country": "GB",
+      "bias": "center-left",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.theguardian.com/world/rss",
+          "topic": "world"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/rss",
+          "topic": "technology"
+        },
+        {
+          "url": "https://www.theguardian.com/environment/rss",
+          "topic": "climate"
+        }
+      ]
+    },
+    {
+      "slug": "the-independent",
+      "name": "The Independent",
+      "homepage_url": "https://www.independent.co.uk",
+      "country": "GB",
+      "bias": "center-left",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:independent.co.uk+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+          "via": "google-news",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "the-telegraph",
+      "name": "The Telegraph",
+      "homepage_url": "https://www.telegraph.co.uk",
+      "country": "GB",
+      "bias": "center-right",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://www.telegraph.co.uk/rss.xml"
+        }
+      ]
+    },
+    {
+      "slug": "daily-mail",
+      "name": "Daily Mail",
+      "homepage_url": "https://www.dailymail.co.uk",
+      "country": "GB",
+      "bias": "right",
+      "trust_score": 40,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:dailymail.co.uk+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+          "via": "google-news"
+        }
+      ]
+    },
+    {
+      "slug": "sky-news",
+      "name": "Sky News",
+      "homepage_url": "https://news.sky.com",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "financial-times",
+      "name": "Financial Times",
+      "homepage_url": "https://www.ft.com",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 88,
+      "feeds": [
+        {
+          "url": "https://www.ft.com/rss/home",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "the-economist",
+      "name": "The Economist",
+      "homepage_url": "https://www.economist.com",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 88,
+      "feeds": [
+        {
+          "url": "https://www.economist.com/latest/rss.xml"
+        }
+      ]
+    },
+    {
+      "slug": "bbc-sport",
+      "name": "BBC Sport",
+      "homepage_url": "https://www.bbc.com/sport",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 86,
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+          "topic": "sports"
+        },
+        {
+          "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+          "topic": "cricket"
+        }
+      ]
+    },
+    {
+      "slug": "new-scientist",
+      "name": "New Scientist",
+      "homepage_url": "https://www.newscientist.com",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://www.newscientist.com/feed/home/",
+          "topic": "science"
+        }
+      ]
+    },
+    {
+      "slug": "carbon-brief",
+      "name": "Carbon Brief",
+      "homepage_url": "https://www.carbonbrief.org",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 88,
+      "feeds": [
+        {
+          "url": "https://www.carbonbrief.org/feed/",
+          "topic": "climate"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-times",
+      "name": "The New York Times",
+      "homepage_url": "https://www.nytimes.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "topic": "world"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+          "topic": "technology"
+        },
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
+          "topic": "climate"
+        }
+      ]
+    },
+    {
+      "slug": "washington-post",
+      "name": "The Washington Post",
+      "homepage_url": "https://www.washingtonpost.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://feeds.washingtonpost.com/rss/world",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "npr",
+      "name": "NPR",
+      "homepage_url": "https://www.npr.org",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://feeds.npr.org/1001/rss.xml"
+        },
+        {
+          "url": "https://feeds.npr.org/1004/rss.xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "cnn",
+      "name": "CNN",
+      "homepage_url": "https://www.cnn.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:cnn.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+          "via": "google-news"
+        }
+      ]
+    },
+    {
+      "slug": "cbs-news",
+      "name": "CBS News",
+      "homepage_url": "https://www.cbsnews.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://www.cbsnews.com/latest/rss/world",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "abc-news",
+      "name": "ABC News",
+      "homepage_url": "https://abcnews.go.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://abcnews.go.com/abcnews/internationalheadlines",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "nbc-news",
+      "name": "NBC News",
+      "homepage_url": "https://www.nbcnews.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://feeds.nbcnews.com/nbcnews/public/world",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "politico",
+      "name": "Politico",
+      "homepage_url": "https://www.politico.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://rss.politico.com/politics-news.xml",
+          "topic": "politics"
+        }
+      ]
+    },
+    {
+      "slug": "axios",
+      "name": "Axios",
+      "homepage_url": "https://www.axios.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://api.axios.com/feed/"
+        }
+      ]
+    },
+    {
+      "slug": "the-atlantic",
+      "name": "The Atlantic",
+      "homepage_url": "https://www.theatlantic.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 76,
+      "feeds": [
+        {
+          "url": "https://www.theatlantic.com/feed/all/"
+        }
+      ]
+    },
+    {
+      "slug": "vox",
+      "name": "Vox",
+      "homepage_url": "https://www.vox.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 70,
+      "feeds": [
+        {
+          "url": "https://www.vox.com/rss/index.xml"
+        }
+      ]
+    },
+    {
+      "slug": "huffpost",
+      "name": "HuffPost",
+      "homepage_url": "https://www.huffpost.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 60,
+      "feeds": [
+        {
+          "url": "https://www.huffpost.com/section/world-news/feed",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "mother-jones",
+      "name": "Mother Jones",
+      "homepage_url": "https://www.motherjones.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 62,
+      "feeds": [
+        {
+          "url": "https://www.motherjones.com/feed/",
+          "topic": "politics"
+        }
+      ]
+    },
+    {
+      "slug": "the-intercept",
+      "name": "The Intercept",
+      "homepage_url": "https://theintercept.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 64,
+      "feeds": [
+        {
+          "url": "https://theintercept.com/feed/?rss"
+        }
+      ]
+    },
+    {
+      "slug": "slate",
+      "name": "Slate",
+      "homepage_url": "https://slate.com",
+      "country": "US",
+      "bias": "left",
+      "trust_score": 62,
+      "feeds": [
+        {
+          "url": "https://slate.com/feeds/all.rss"
+        }
+      ]
+    },
+    {
+      "slug": "the-hill",
+      "name": "The Hill",
+      "homepage_url": "https://thehill.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://thehill.com/news/feed/",
+          "topic": "politics"
+        }
+      ]
+    },
+    {
+      "slug": "wall-street-journal",
+      "name": "The Wall Street Journal",
+      "homepage_url": "https://www.wsj.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:wsj.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+          "via": "google-news"
+        }
+      ]
+    },
+    {
+      "slug": "bloomberg",
+      "name": "Bloomberg",
+      "homepage_url": "https://www.bloomberg.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://feeds.bloomberg.com/markets/news.rss",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "cnbc",
+      "name": "CNBC",
+      "homepage_url": "https://www.cnbc.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+          "topic": "world"
+        },
+        {
+          "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html",
+          "topic": "business"
+        }
+      ]
+    },
+    {
+      "slug": "reason",
+      "name": "Reason",
+      "homepage_url": "https://reason.com",
+      "country": "US",
+      "bias": "center-right",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://reason.com/feed/"
+        }
+      ]
+    },
+    {
+      "slug": "new-york-post",
+      "name": "New York Post",
+      "homepage_url": "https://nypost.com",
+      "country": "US",
+      "bias": "center-right",
+      "trust_score": 55,
+      "feeds": [
+        {
+          "url": "https://nypost.com/news/feed/"
+        }
+      ]
+    },
+    {
+      "slug": "washington-examiner",
+      "name": "Washington Examiner",
+      "homepage_url": "https://www.washingtonexaminer.com",
+      "country": "US",
+      "bias": "center-right",
+      "trust_score": 56,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:washingtonexaminer.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+          "via": "google-news",
+          "topic": "politics"
+        }
+      ]
+    },
+    {
+      "slug": "washington-times",
+      "name": "The Washington Times",
+      "homepage_url": "https://www.washingtontimes.com",
+      "country": "US",
+      "bias": "center-right",
+      "trust_score": 56,
+      "feeds": [
+        {
+          "url": "https://www.washingtontimes.com/rss/headlines/news/world/",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "fox-news",
+      "name": "Fox News",
+      "homepage_url": "https://www.foxnews.com",
+      "country": "US",
+      "bias": "right",
+      "trust_score": 55,
+      "feeds": [
+        {
+          "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+          "topic": "world"
+        },
+        {
+          "url": "https://moxie.foxnews.com/google-publisher/politics.xml",
+          "topic": "politics"
+        }
+      ]
+    },
+    {
+      "slug": "national-review",
+      "name": "National Review",
+      "homepage_url": "https://www.nationalreview.com",
+      "country": "US",
+      "bias": "right",
+      "trust_score": 62,
+      "feeds": [
+        {
+          "url": "https://www.nationalreview.com/feed/"
+        }
+      ]
+    },
+    {
+      "slug": "the-federalist",
+      "name": "The Federalist",
+      "homepage_url": "https://thefederalist.com",
+      "country": "US",
+      "bias": "right",
+      "trust_score": 45,
+      "feeds": [
+        {
+          "url": "https://thefederalist.com/feed/"
+        }
+      ]
+    },
+    {
+      "slug": "daily-wire",
+      "name": "The Daily Wire",
+      "homepage_url": "https://www.dailywire.com",
+      "country": "US",
+      "bias": "right",
+      "trust_score": 45,
+      "feeds": [
+        {
+          "url": "https://www.dailywire.com/feeds/rss.xml"
+        }
+      ]
+    },
+    {
+      "slug": "newsmax",
+      "name": "Newsmax",
+      "homepage_url": "https://www.newsmax.com",
+      "country": "US",
+      "bias": "right",
+      "trust_score": 40,
+      "feeds": [
+        {
+          "url": "https://www.newsmax.com/rss/Newsfront/16/"
+        }
+      ]
+    },
+    {
+      "slug": "breitbart",
+      "name": "Breitbart",
+      "homepage_url": "https://www.breitbart.com",
+      "country": "US",
+      "bias": "right",
+      "trust_score": 30,
+      "feeds": [
+        {
+          "url": "https://feeds.feedburner.com/breitbart"
+        }
+      ]
+    },
+    {
+      "slug": "espn",
+      "name": "ESPN",
+      "homepage_url": "https://www.espn.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.espn.com/espn/rss/news",
+          "topic": "sports"
+        }
+      ]
+    },
+    {
+      "slug": "variety",
+      "name": "Variety",
+      "homepage_url": "https://variety.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 75,
+      "feeds": [
+        {
+          "url": "https://variety.com/feed/",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "slug": "hollywood-reporter",
+      "name": "The Hollywood Reporter",
+      "homepage_url": "https://www.hollywoodreporter.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 75,
+      "feeds": [
+        {
+          "url": "https://www.hollywoodreporter.com/feed/",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "slug": "techcrunch",
+      "name": "TechCrunch",
+      "homepage_url": "https://techcrunch.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://techcrunch.com/feed/",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "the-verge",
+      "name": "The Verge",
+      "homepage_url": "https://www.theverge.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 76,
+      "feeds": [
+        {
+          "url": "https://www.theverge.com/rss/index.xml",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "wired",
+      "name": "Wired",
+      "homepage_url": "https://www.wired.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://www.wired.com/feed/rss",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "ars-technica",
+      "name": "Ars Technica",
+      "homepage_url": "https://arstechnica.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "engadget",
+      "name": "Engadget",
+      "homepage_url": "https://www.engadget.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://www.engadget.com/rss.xml",
+          "topic": "technology"
+        }
+      ]
+    },
+    {
+      "slug": "mit-technology-review",
+      "name": "MIT Technology Review",
+      "homepage_url": "https://www.technologyreview.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 88,
+      "feeds": [
+        {
+          "url": "https://www.technologyreview.com/feed/",
+          "topic": "ai"
+        }
+      ]
+    },
+    {
+      "slug": "venturebeat",
+      "name": "VentureBeat",
+      "homepage_url": "https://venturebeat.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:venturebeat.com+when:7d&hl=en-US&gl=US&ceid=US:en",
+          "via": "google-news",
+          "topic": "ai"
+        }
+      ]
+    },
+    {
+      "slug": "scientific-american",
+      "name": "Scientific American",
+      "homepage_url": "https://www.scientificamerican.com",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://www.scientificamerican.com/platform/syndication/rss/",
+          "topic": "science"
+        }
+      ]
+    },
+    {
+      "slug": "science-daily",
+      "name": "ScienceDaily",
+      "homepage_url": "https://www.sciencedaily.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 84,
+      "feeds": [
+        {
+          "url": "https://www.sciencedaily.com/rss/top/science.xml",
+          "topic": "science"
+        }
+      ]
+    },
+    {
+      "slug": "nasa",
+      "name": "NASA",
+      "homepage_url": "https://www.nasa.gov",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 92,
+      "feeds": [
+        {
+          "url": "https://www.nasa.gov/news-release/feed/",
+          "topic": "science"
+        }
+      ]
+    },
+    {
+      "slug": "stat-news",
+      "name": "STAT",
+      "homepage_url": "https://www.statnews.com",
+      "country": "US",
+      "bias": "center",
+      "trust_score": 86,
+      "feeds": [
+        {
+          "url": "https://www.statnews.com/feed/",
+          "topic": "health"
+        }
+      ]
+    },
+    {
+      "slug": "inside-climate-news",
+      "name": "Inside Climate News",
+      "homepage_url": "https://insideclimatenews.org",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://insideclimatenews.org/feed/",
+          "topic": "climate"
+        }
+      ]
+    },
+    {
+      "slug": "grist",
+      "name": "Grist",
+      "homepage_url": "https://grist.org",
+      "country": "US",
+      "bias": "center-left",
+      "trust_score": 76,
+      "feeds": [
+        {
+          "url": "https://grist.org/feed/",
+          "topic": "climate"
+        }
+      ]
+    },
+    {
+      "slug": "nature",
+      "name": "Nature",
+      "homepage_url": "https://www.nature.com",
+      "country": "GB",
+      "bias": "center",
+      "trust_score": 95,
+      "feeds": [
+        {
+          "url": "https://www.nature.com/nature.rss",
+          "topic": "science"
+        }
+      ]
+    },
+    {
+      "slug": "who",
+      "name": "World Health Organization",
+      "homepage_url": "https://www.who.int",
+      "country": "CH",
+      "bias": "center",
+      "trust_score": 90,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:who.int+when:2d&hl=en-US&gl=US&ceid=US:en",
+          "via": "google-news",
+          "topic": "health"
+        }
+      ]
+    },
+    {
+      "slug": "al-jazeera",
+      "name": "Al Jazeera English",
+      "homepage_url": "https://www.aljazeera.com",
+      "country": "QA",
+      "bias": "center-left",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "dw",
+      "name": "DW (Deutsche Welle)",
+      "homepage_url": "https://www.dw.com/en",
+      "country": "DE",
+      "bias": "center",
+      "trust_score": 85,
+      "feeds": [
+        {
+          "url": "https://rss.dw.com/rdf/rss-en-all",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "france-24",
+      "name": "France 24",
+      "homepage_url": "https://www.france24.com/en",
+      "country": "FR",
+      "bias": "center",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://www.france24.com/en/rss",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "euronews",
+      "name": "Euronews",
+      "homepage_url": "https://www.euronews.com",
+      "country": "FR",
+      "bias": "center",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://www.euronews.com/rss",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "cbc",
+      "name": "CBC News",
+      "homepage_url": "https://www.cbc.ca/news",
+      "country": "CA",
+      "bias": "center-left",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "abc-australia",
+      "name": "ABC News (Australia)",
+      "homepage_url": "https://www.abc.net.au/news",
+      "country": "AU",
+      "bias": "center-left",
+      "trust_score": 82,
+      "feeds": [
+        {
+          "url": "https://www.abc.net.au/news/feed/51120/rss.xml"
+        }
+      ]
+    },
+    {
+      "slug": "japan-times",
+      "name": "The Japan Times",
+      "homepage_url": "https://www.japantimes.co.jp",
+      "country": "JP",
+      "bias": "center",
+      "trust_score": 80,
+      "feeds": [
+        {
+          "url": "https://www.japantimes.co.jp/feed/",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "scmp",
+      "name": "South China Morning Post",
+      "homepage_url": "https://www.scmp.com",
+      "country": "HK",
+      "bias": "center",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://www.scmp.com/rss/91/feed",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "straits-times",
+      "name": "The Straits Times",
+      "homepage_url": "https://www.straitstimes.com",
+      "country": "SG",
+      "bias": "center",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://www.straitstimes.com/news/world/rss.xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "channel-news-asia",
+      "name": "CNA",
+      "homepage_url": "https://www.channelnewsasia.com",
+      "country": "SG",
+      "bias": "center",
+      "trust_score": 78,
+      "feeds": [
+        {
+          "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+          "topic": "world"
+        }
+      ]
+    },
+    {
+      "slug": "dawn",
+      "name": "Dawn",
+      "homepage_url": "https://www.dawn.com",
+      "country": "PK",
+      "bias": "center",
+      "trust_score": 74,
+      "feeds": [
+        {
+          "url": "https://www.dawn.com/feeds/home"
+        }
+      ]
+    },
+    {
+      "slug": "the-daily-star-bd",
+      "name": "The Daily Star (Bangladesh)",
+      "homepage_url": "https://www.thedailystar.net",
+      "country": "BD",
+      "bias": "center",
+      "trust_score": 72,
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss/search?q=site:thedailystar.net+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+          "via": "google-news"
+        }
+      ]
+    },
+    {
+      "slug": "gulf-news",
+      "name": "Gulf News",
+      "homepage_url": "https://gulfnews.com",
+      "country": "AE",
+      "bias": "center",
+      "trust_score": 68,
+      "feeds": [
+        {
+          "url": "https://gulfnews.com/feed"
+        }
+      ]
+    }
+  ]
+}

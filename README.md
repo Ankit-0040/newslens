@@ -30,7 +30,14 @@ newslens/
 
 ## Run locally
 
-**Requirements:** Node.js 20+, Python 3.12+
+**Requirements:** Node.js 20+, Python 3.12+, a free [Neon](https://neon.com) Postgres project
+
+Database connection (repo root). This writes `DATABASE_URL` and `DATABASE_URL_UNPOOLED` to `.env.local`:
+
+```bash
+npm i -g neon@latest
+neon init          # or, for an already linked project: neon env pull
+```
 
 Backend (http://localhost:8000, docs at `/docs`):
 
@@ -40,8 +47,21 @@ python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 copy .env.example .env          # macOS/Linux: cp .env.example .env
+alembic upgrade head            # create the tables
+python -m scripts.seed          # load topics, 112 sources and bundles
 uvicorn app.main:app --reload
 ```
+
+## Database
+
+15 tables, managed with Alembic migrations (`backend/alembic/versions/`):
+
+- **Catalog:** `sources` (outlet, political lean, trust score), `source_feeds` (RSS URLs + fetch bookkeeping), `topics`, `bundles`, `bundle_sources`
+- **Content:** `articles` (with a generated, weighted `tsvector` column for full-text search and a trigram index for typo-tolerant title search), `article_topics`, `story_clusters`
+- **Users:** `users`, `user_topic_prefs`, `user_source_prefs`, `bundle_follows`
+- **Behaviour:** `article_reactions` (thumbs up/down), `interactions` (views, skips, reading time), `bookmarks` (folders + reading progress)
+
+The app uses Neon's pooled connection; migrations use the direct connection.
 
 Frontend (http://localhost:5173):
 
@@ -54,7 +74,7 @@ npm run dev
 ## Roadmap
 
 - [x] Phase 0: project setup
-- [ ] Phase 1: database schema + source list
+- [x] Phase 1: database schema + source list
 - [ ] Phase 2: RSS ingestion pipeline
 - [ ] Phase 3: feed UI
 - [ ] Phase 4: Google sign-in + onboarding
